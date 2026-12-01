@@ -1,0 +1,32 @@
+[debug] Packaging /Users/shizhihui/ccfb/runs/46712/workspace/part-transposer/target/out/jvm/scala-3.9.0/part-transposer/part-transposer_3-tests.jar ...
+[debug] Input file mappings:
+[debug] 	transposer/IntervalSuite.class
+[debug] 	  /Users/shizhihui/ccfb/runs/46712/workspace/part-transposer/target/out/jvm/scala-3.9.0/part-transposer/test-classes/transposer/IntervalSuite.class
+[debug] 	transposer/IntervalSuite.tasty
+[debug] 	  /Users/shizhihui/ccfb/runs/46712/workspace/part-transposer/target/out/jvm/scala-3.9.0/part-transposer/test-classes/transposer/IntervalSuite.tasty
+[debug] 	transposer/KeySignatureSuite.class
+[debug] 	  /Users/shizhihui/ccfb/runs/46712/workspace/part-transposer/target/out/jvm/scala-3.9.0/part-transposer/test-classes/transposer/KeySignatureSuite.class
+[debug] 	transposer/KeySignatureSuite.tasty
+[debug] 	  /Users/shizhihui/ccfb/runs/46712/workspace/part-transposer/target/out/jvm/scala-3.9.0/part-transposer/test-classes/transposer/KeySignatureSuite.tasty
+[debug] 	transposer/OctaveSuite.class
+[debug] 	  /Users/shizhihui/ccfb/runs/46712/workspace/part-transposer/target/out/jvm/scala-3.9.0/part-transposer/test-classes/transposer/OctaveSuite.class
+[debug] 	transposer/OctaveSuite.tasty
+[debug] 	  /Users/shizhihui/ccfb/runs/46712/workspace/part-transposer/target/out/jvm/scala-3.9.0/part-transposer/test-classes/transposer/OctaveSuite.tasty
+[debug] 	transposer/PitchNameSuite.class
+[debug] 	  /Users/shizhihui/ccfb/runs/46712/workspace/part-transposer/target/out/jvm/scala-3.9.0/part-transposer/test-classes/transposer/PitchNameSuite.class
+[debug] 	transposer/PitchNameSuite.tasty
+[debug] 	  /Users/shizhihui/ccfb/runs/46712/workspace/part-transposer/target/out/jvm/scala-3.9.0/part-transposer/test-classes/transposer/PitchNameSuite.tasty
+[debug] 	transposer/SpellingSuite.class
+[debug] 	  /Users/shizhihui/ccfb/runs/46712/workspace/part-transposer/target/out/jvm/scala-3.9.0/part-transposer/test-classes/transposer/SpellingSuite.class
+[debug] 	transposer/SpellingSuite.tasty
+[debug] 	  /Users/shizhihui/ccfb/runs/46712/workspace/part-transposer/target/out/jvm/scala-3.9.0/part-transposer/test-classes/transposer/SpellingSuite.tasty
+[debug] 	transposer/TransposerSuite$$anon$1.class
+[debug] 	  /Users/shizhihui/ccfb/runs/46712/workspace/part-transposer/target/out/jvm/scala-3.9.0/part-transposer/test-classes/transposer/TransposerSuite$$anon$1.class
+[debug] 	transposer/TransposerSuite$$anon$2.class
+[debug] 	  /Users/shizhihui/ccfb/runs/46712/workspace/part-transposer/target/out/jvm/scala-3.9.0/part-transposer/test-classes/transposer/TransposerSuite$$anon$2.class
+[debug] 	transposer/TransposerSuite.class
+[debug] 	  /Users/shizhihui/ccfb/runs/46712/workspace/part-transposer/target/out/jvm/scala-3.9.0/part-transposer/test-classes/transposer/TransposerSuite.class
+[debug] 	transposer/TransposerSuite.tasty
+[debug] 	  /Users/shizhihui/ccfb/runs/46712/workspace/part-transposer/target/out/jvm/scala-3.9.0/part-transposer/test-classes/transposer/TransposerSuite.tasty
+[debug] Done packaging.
+[debug] wrote ${OUT}/jvm/scala-3.9.0/part-transposer/part-transposer_3-tests.jar

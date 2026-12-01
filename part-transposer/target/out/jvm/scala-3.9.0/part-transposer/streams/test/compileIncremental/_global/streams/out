@@ -1,0 +1,43 @@
+[debug] [root] [zinc] IncrementalCompile -----------
+[debug] [root] IncrementalCompile.incrementalCompile
+[debug] [root] [inv] Initial changes
+[debug] [inv]   full compilation
+[debug] [root] [inv] Initial invalidation outcome
+[debug] [inv]   sources:
+[debug] [inv]     ${BASE}/src/test/scala/transposer/IntervalSuite.scala
+[debug] [inv]     ${BASE}/src/test/scala/transposer/KeySignatureSuite.scala
+[debug] [inv]     ${BASE}/src/test/scala/transposer/OctaveSuite.scala
+[debug] [inv]     ${BASE}/src/test/scala/transposer/PitchNameSuite.scala
+[debug] [inv]     ${BASE}/src/test/scala/transposer/SpellingSuite.scala
+[debug] [inv]     ${BASE}/src/test/scala/transposer/TransposerSuite.scala
+[debug] [root] [inv] Recompiling all sources: number of invalidated sources > 50.0 percent of all sources
+[debug] [root] [inv] Cycle 1
+[debug] [inv]   initially changed sources:
+[debug] [inv]     ${BASE}/src/test/scala/transposer/IntervalSuite.scala
+[debug] [inv]     ${BASE}/src/test/scala/transposer/KeySignatureSuite.scala
+[debug] [inv]     ${BASE}/src/test/scala/transposer/OctaveSuite.scala
+[debug] [inv]     ${BASE}/src/test/scala/transposer/PitchNameSuite.scala
+[debug] [inv]     ${BASE}/src/test/scala/transposer/SpellingSuite.scala
+[debug] [inv]     ${BASE}/src/test/scala/transposer/TransposerSuite.scala
+[debug] [inv]   sources selected for recompilation:
+[debug] [inv]     ${BASE}/src/test/scala/transposer/IntervalSuite.scala
+[debug] [inv]     ${BASE}/src/test/scala/transposer/KeySignatureSuite.scala
+[debug] [inv]     ${BASE}/src/test/scala/transposer/OctaveSuite.scala
+[debug] [inv]     ${BASE}/src/test/scala/transposer/PitchNameSuite.scala
+[debug] [inv]     ${BASE}/src/test/scala/transposer/SpellingSuite.scala
+[debug] [inv]     ${BASE}/src/test/scala/transposer/TransposerSuite.scala
+[info] [root] compiling 6 Scala sources to /Users/shizhihui/ccfb/runs/46712/workspace/part-transposer/target/out/jvm/scala-3.9.0/part-transposer/test-classes ...
+[debug] [root] Returning already retrieved and compiled bridge: /Users/shizhihui/Library/Caches/Coursier/v1/https/repo1.maven.org/maven2/org/scala-lang/scala3-sbt-bridge/3.9.0/scala3-sbt-bridge-3.9.0.jar.
+[debug] [root] [zinc] Running cached compiler 46d154e8 for Scala Compiler version 3.9.0
+[debug] [root] [zinc] The Scala compiler is invoked with:
+[debug] 	-deprecation
+[debug] 	-feature
+[debug] 	-unchecked
+[debug] 	-Wunused:all
+[debug] 	-classpath
+[debug] 	/Users/shizhihui/ccfb/runs/46712/workspace/part-transposer/target/out/jvm/scala-3.9.0/part-transposer/test-classes:/Users/shizhihui/ccfb/runs/46712/workspace/part-transposer/target/out/jvm/scala-3.9.0/part-transposer/part-transposer_3.jar:/Users/shizhihui/Library/Caches/Coursier/v1/https/repo1.maven.org/maven2/org/scala-lang/scala3-library_3/3.9.0/scala3-library_3-3.9.0.jar:/Users/shizhihui/Library/Caches/Coursier/v1/https/repo1.maven.org/maven2/org/scalameta/munit_3/1.0.2/munit_3-1.0.2.jar:/Users/shizhihui/.sbt/boot/scala-3.9.0/lib/scala-library.jar:/Users/shizhihui/Library/Caches/Coursier/v1/https/repo1.maven.org/maven2/org/scalameta/junit-interface/1.0.2/junit-interface-1.0.2.jar:/Users/shizhihui/Library/Caches/Coursier/v1/https/repo1.maven.org/maven2/org/scalameta/munit-diff_3/1.0.2/munit-diff_3-1.0.2.jar:/Users/shizhihui/Library/Caches/Coursier/v1/https/repo1.maven.org/maven2/junit/junit/4.13.2/junit-4.13.2.jar:/Users/shizhihui/Library/Caches/Coursier/v1/https/repo1.maven.org/maven2/org/scala-sbt/test-interface/1.0/test-interface-1.0.jar:/Users/shizhihui/Library/Caches/Coursier/v1/https/repo1.maven.org/maven2/org/hamcrest/hamcrest-core/1.3/hamcrest-core-1.3.jar
+[debug] [root] Scala compilation took 0.193086625 s
+[info] [root] done compiling
+[debug] [root] [inv] Cycle 1 outcome
+[debug] [inv]   full compilation complete
+[debug] wrote ${OUT}/jvm/scala-3.9.0/part-transposer/test-classes

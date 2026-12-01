@@ -1,0 +1,15 @@
+[debug] Running TaskDef(transposer.KeySignatureSuite, CustomFingerprint{suite='munit.Suite'}, false, [SuiteSelector])
+[debug] Running TaskDef(transposer.OctaveSuite, CustomFingerprint{suite='munit.Suite'}, false, [SuiteSelector])
+[debug] Running TaskDef(transposer.TransposerSuite, CustomFingerprint{suite='munit.Suite'}, false, [SuiteSelector])
+[debug] Running TaskDef(transposer.IntervalSuite, CustomFingerprint{suite='munit.Suite'}, false, [SuiteSelector])
+[debug] Running TaskDef(transposer.SpellingSuite, CustomFingerprint{suite='munit.Suite'}, false, [SuiteSelector])
+[debug] Running TaskDef(transposer.PitchNameSuite, CustomFingerprint{suite='munit.Suite'}, false, [SuiteSelector])
+[debug] Summary for munit not available.
+[info] passed: total 6, failed 0, errors 0, passed 6, cached 0
+[debug] passed tests:
+[debug]         transposer.TransposerSuite
+[debug]         transposer.OctaveSuite
+[debug]         transposer.KeySignatureSuite
+[debug]         transposer.SpellingSuite
+[debug]         transposer.IntervalSuite
+[debug]         transposer.PitchNameSuite

@@ -1,0 +1,5 @@
+[debug] Created transactional ClassFileManager with tempDir = /Users/shizhihui/ccfb/runs/46712/workspace/part-transposer/target/out/jvm/scala-3.9.0/part-transposer-build/classes.bak
+[debug] About to delete class files:
+[debug] We backup class files:
+[debug] Created transactional ClassFileManager with tempDir = /Users/shizhihui/ccfb/runs/46712/workspace/part-transposer/target/out/jvm/scala-3.9.0/part-transposer-build/classes.bak
+[debug] Removing the temporary directory used for backing up class files: /Users/shizhihui/ccfb/runs/46712/workspace/part-transposer/target/out/jvm/scala-3.9.0/part-transposer-build/classes.bak

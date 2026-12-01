@@ -1,0 +1,9 @@
+{
+  "key": { "tonic": "Gb", "mode": "major" },
+  "events": [
+    { "type": "note", "pitch": "Fbb4", "beats": 1 },
+    { "type": "note", "pitch": "Bbb4", "beats": 1 },
+    { "type": "note", "pitch": "Db5", "beats": 2 }
+  ],
+  "instruments": ["clarinet-bb"]
+}

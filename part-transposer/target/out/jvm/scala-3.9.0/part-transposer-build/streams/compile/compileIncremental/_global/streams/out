@@ -1,0 +1,5 @@
+[debug] [part-transposer-build] [zinc] IncrementalCompile -----------
+[debug] [part-transposer-build] IncrementalCompile.incrementalCompile
+[debug] [part-transposer-build] [inv] Initial changes
+[debug] [inv]   full compilation
+[debug] wrote ${OUT}/jvm/scala-3.9.0/part-transposer-build/classes

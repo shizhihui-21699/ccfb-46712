@@ -1,0 +1,58 @@
+[debug] [root] [zinc] IncrementalCompile -----------
+[debug] [root] IncrementalCompile.incrementalCompile
+[debug] [root] [inv] Initial changes
+[debug] [inv]   full compilation
+[debug] [root] [inv] Initial invalidation outcome
+[debug] [inv]   sources:
+[debug] [inv]     ${BASE}/src/main/scala/transposer/Instrument.scala
+[debug] [inv]     ${BASE}/src/main/scala/transposer/Interval.scala
+[debug] [inv]     ${BASE}/src/main/scala/transposer/KeySignature.scala
+[debug] [inv]     ${BASE}/src/main/scala/transposer/Main.scala
+[debug] [inv]     ${BASE}/src/main/scala/transposer/Music.scala
+[debug] [inv]     ${BASE}/src/main/scala/transposer/PitchName.scala
+[debug] [inv]     ${BASE}/src/main/scala/transposer/Protocol.scala
+[debug] [inv]     ${BASE}/src/main/scala/transposer/Spelling.scala
+[debug] [inv]     ${BASE}/src/main/scala/transposer/Transposer.scala
+[debug] [inv]     ${BASE}/src/main/scala/transposer/http/PartServer.scala
+[debug] [inv]     ${BASE}/src/main/scala/transposer/json/Json.scala
+[debug] [root] [inv] Recompiling all sources: number of invalidated sources > 50.0 percent of all sources
+[debug] [root] [inv] Cycle 1
+[debug] [inv]   initially changed sources:
+[debug] [inv]     ${BASE}/src/main/scala/transposer/Instrument.scala
+[debug] [inv]     ${BASE}/src/main/scala/transposer/Interval.scala
+[debug] [inv]     ${BASE}/src/main/scala/transposer/KeySignature.scala
+[debug] [inv]     ${BASE}/src/main/scala/transposer/Main.scala
+[debug] [inv]     ${BASE}/src/main/scala/transposer/Music.scala
+[debug] [inv]     ${BASE}/src/main/scala/transposer/PitchName.scala
+[debug] [inv]     ${BASE}/src/main/scala/transposer/Protocol.scala
+[debug] [inv]     ${BASE}/src/main/scala/transposer/Spelling.scala
+[debug] [inv]     ${BASE}/src/main/scala/transposer/Transposer.scala
+[debug] [inv]     ${BASE}/src/main/scala/transposer/http/PartServer.scala
+[debug] [inv]     ${BASE}/src/main/scala/transposer/json/Json.scala
+[debug] [inv]   sources selected for recompilation:
+[debug] [inv]     ${BASE}/src/main/scala/transposer/Instrument.scala
+[debug] [inv]     ${BASE}/src/main/scala/transposer/Interval.scala
+[debug] [inv]     ${BASE}/src/main/scala/transposer/KeySignature.scala
+[debug] [inv]     ${BASE}/src/main/scala/transposer/Main.scala
+[debug] [inv]     ${BASE}/src/main/scala/transposer/Music.scala
+[debug] [inv]     ${BASE}/src/main/scala/transposer/PitchName.scala
+[debug] [inv]     ${BASE}/src/main/scala/transposer/Protocol.scala
+[debug] [inv]     ${BASE}/src/main/scala/transposer/Spelling.scala
+[debug] [inv]     ${BASE}/src/main/scala/transposer/Transposer.scala
+[debug] [inv]     ${BASE}/src/main/scala/transposer/http/PartServer.scala
+[debug] [inv]     ${BASE}/src/main/scala/transposer/json/Json.scala
+[info] [root] compiling 11 Scala sources to /Users/shizhihui/ccfb/runs/46712/workspace/part-transposer/target/out/jvm/scala-3.9.0/part-transposer/classes ...
+[debug] [root] Returning already retrieved and compiled bridge: /Users/shizhihui/Library/Caches/Coursier/v1/https/repo1.maven.org/maven2/org/scala-lang/scala3-sbt-bridge/3.9.0/scala3-sbt-bridge-3.9.0.jar.
+[debug] [root] [zinc] Running cached compiler 2258e83d for Scala Compiler version 3.9.0
+[debug] [root] [zinc] The Scala compiler is invoked with:
+[debug] 	-deprecation
+[debug] 	-feature
+[debug] 	-unchecked
+[debug] 	-Wunused:all
+[debug] 	-classpath
+[debug] 	/Users/shizhihui/ccfb/runs/46712/workspace/part-transposer/target/out/jvm/scala-3.9.0/part-transposer/classes:/Users/shizhihui/Library/Caches/Coursier/v1/https/repo1.maven.org/maven2/org/scala-lang/scala3-library_3/3.9.0/scala3-library_3-3.9.0.jar:/Users/shizhihui/.sbt/boot/scala-3.9.0/lib/scala-library.jar
+[debug] [root] Scala compilation took 0.335825625 s
+[info] [root] done compiling
+[debug] [root] [inv] Cycle 1 outcome
+[debug] [inv]   full compilation complete
+[debug] wrote ${OUT}/jvm/scala-3.9.0/part-transposer/classes
